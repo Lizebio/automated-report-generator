@@ -1,0 +1,501 @@
+deal_id,date,rep,region,product,channel,revenue_eur,discount_pct,net_revenue,days_to_close,won
+D0001,2024-02-02,Sara M.,Dublin,SaaS Pro,Outbound,16873,0.14,14510,1,0
+D0002,2024-04-17,Alice B.,Limerick,Consulting,Direct,6776,0.12,5962,10,1
+D0003,2024-01-02,Cian O.,Limerick,Consulting,Inbound,6943,0.11,6179,15,0
+D0004,2024-06-11,Alice B.,Dublin,SaaS Pro,Direct,8781,0.15,7463,23,1
+D0005,2024-12-17,Tom K.,Limerick,Support Package,Direct,3590,0.0,3590,6,0
+D0006,2024-09-10,Niamh R.,Cork,Support Package,Inbound,2024,0.06,1902,63,1
+D0007,2024-05-28,Alice B.,Limerick,SaaS Pro,Direct,16386,0.17,13600,4,0
+D0008,2024-05-31,Alice B.,Galway,SaaS Pro,Outbound,5819,0.16,4887,6,0
+D0009,2024-06-04,Sara M.,Waterford,Support Package,Outbound,3208,0.21,2534,62,0
+D0010,2024-09-02,Tom K.,Limerick,Support Package,Outbound,1812,0.1,1630,67,0
+D0011,2024-12-11,Cian O.,Galway,SaaS Pro,Direct,11482,0.09,10448,95,0
+D0012,2024-03-24,Niamh R.,Limerick,Consulting,Inbound,6244,0.17,5182,22,1
+D0013,2024-06-06,Cian O.,Waterford,Consulting,Outbound,5798,0.18,4754,34,1
+D0014,2024-01-07,Tom K.,Waterford,SaaS Pro,Partner,15434,0.04,14816,53,1
+D0015,2024-10-22,Sara M.,Limerick,Consulting,Inbound,9801,0.13,8526,3,0
+D0016,2024-07-15,Cian O.,Waterford,Support Package,Partner,2072,0.15,1761,17,0
+D0017,2024-01-29,Declan F.,Galway,Support Package,Partner,2332,0.19,1888,10,1
+D0018,2024-07-31,Sara M.,Dublin,Support Package,Inbound,2831,0.1,2547,4,0
+D0019,2024-11-21,Tom K.,Waterford,Consulting,Partner,6625,0.15,5631,20,0
+D0020,2024-05-10,Alice B.,Dublin,SaaS Basic,Direct,3549,0.2,2839,1,0
+D0021,2024-05-23,Tom K.,Galway,SaaS Basic,Direct,3243,0.11,2886,26,0
+D0022,2024-03-26,Tom K.,Galway,Support Package,Partner,2646,0.05,2513,36,1
+D0023,2024-12-25,Sara M.,Limerick,SaaS Enterprise,Outbound,42841,0.16,35986,35,1
+D0024,2024-08-03,Tom K.,Galway,SaaS Basic,Direct,3501,0.01,3465,16,1
+D0025,2024-04-17,Niamh R.,Limerick,SaaS Enterprise,Direct,45571,0.22,35545,32,1
+D0026,2024-03-23,Declan F.,Waterford,SaaS Pro,Outbound,10089,0.0,10089,21,1
+D0027,2024-11-18,Cian O.,Waterford,Support Package,Outbound,2575,0.21,2034,70,0
+D0028,2024-12-11,Niamh R.,Galway,SaaS Pro,Outbound,13851,0.13,12050,4,1
+D0029,2024-04-18,Alice B.,Galway,SaaS Basic,Direct,4837,0.18,3966,15,1
+D0030,2024-03-22,Declan F.,Waterford,SaaS Basic,Inbound,4103,0.08,3774,5,0
+D0031,2024-01-20,Niamh R.,Cork,SaaS Pro,Outbound,11373,0.0,11373,41,0
+D0032,2024-12-26,Niamh R.,Waterford,SaaS Pro,Direct,13759,0.21,10869,38,0
+D0033,2024-10-20,Cian O.,Limerick,Consulting,Partner,8571,0.05,8142,41,1
+D0034,2024-05-31,Niamh R.,Limerick,Consulting,Direct,9770,0.03,9476,12,0
+D0035,2024-05-24,Alice B.,Cork,SaaS Enterprise,Partner,50770,0.15,43154,16,1
+D0036,2024-03-10,Sara M.,Limerick,SaaS Enterprise,Partner,41646,0.2,33316,100,1
+D0037,2024-10-07,Sara M.,Waterford,SaaS Enterprise,Outbound,57730,0.17,47915,3,0
+D0038,2024-02-13,Tom K.,Cork,Support Package,Partner,3449,0.06,3242,89,0
+D0039,2024-11-03,Niamh R.,Galway,Support Package,Inbound,3865,0.05,3671,15,0
+D0040,2024-11-05,Cian O.,Limerick,SaaS Enterprise,Partner,29289,0.09,26652,8,1
+D0041,2024-01-21,Declan F.,Dublin,Support Package,Outbound,2600,0.14,2236,1,1
+D0042,2024-11-10,Niamh R.,Limerick,SaaS Pro,Direct,14628,0.21,11556,28,1
+D0043,2024-05-16,Sara M.,Galway,Support Package,Direct,2697,0.14,2319,65,1
+D0044,2024-01-24,Sara M.,Dublin,Consulting,Direct,3955,0.22,3084,13,1
+D0045,2024-01-21,Tom K.,Cork,SaaS Basic,Outbound,4758,0.1,4282,1,0
+D0046,2024-05-03,Tom K.,Dublin,SaaS Pro,Outbound,14286,0.03,13857,79,1
+D0047,2024-05-30,Niamh R.,Galway,Consulting,Outbound,7555,0.2,6044,80,1
+D0048,2024-01-21,Alice B.,Dublin,SaaS Enterprise,Inbound,42741,0.03,41458,35,0
+D0049,2024-07-23,Alice B.,Dublin,Support Package,Inbound,2623,0.08,2413,37,1
+D0050,2024-04-20,Niamh R.,Waterford,Support Package,Outbound,2574,0.24,1956,3,1
+D0051,2024-06-06,Tom K.,Cork,SaaS Enterprise,Inbound,46370,0.06,43587,24,1
+D0052,2024-08-17,Alice B.,Waterford,SaaS Basic,Inbound,5770,0.2,4616,55,1
+D0053,2024-06-16,Tom K.,Galway,SaaS Pro,Inbound,10874,0.1,9786,26,1
+D0054,2024-10-23,Niamh R.,Dublin,SaaS Pro,Partner,10083,0.08,9276,104,1
+D0055,2024-02-07,Sara M.,Waterford,SaaS Pro,Direct,10968,0.01,10858,48,1
+D0056,2024-07-02,Declan F.,Limerick,SaaS Basic,Partner,4549,0.01,4503,7,1
+D0057,2024-02-09,Niamh R.,Cork,SaaS Basic,Partner,3996,0.13,3476,59,0
+D0058,2024-06-12,Sara M.,Dublin,SaaS Pro,Inbound,15673,0.25,11754,41,0
+D0059,2024-01-17,Sara M.,Waterford,SaaS Pro,Partner,8715,0.22,6797,1,1
+D0060,2024-01-25,Cian O.,Cork,SaaS Pro,Inbound,12508,0.07,11632,3,1
+D0061,2024-08-08,Niamh R.,Galway,SaaS Basic,Outbound,5333,0.17,4426,24,1
+D0062,2024-06-22,Tom K.,Galway,Support Package,Outbound,1903,0.11,1693,1,1
+D0063,2024-10-19,Alice B.,Dublin,SaaS Basic,Inbound,2955,0.2,2364,8,0
+D0064,2024-05-12,Sara M.,Limerick,Support Package,Outbound,2696,0.03,2615,40,1
+D0065,2024-01-04,Tom K.,Waterford,SaaS Pro,Inbound,13051,0.15,11093,105,1
+D0066,2024-12-17,Cian O.,Cork,Support Package,Partner,1679,0.22,1309,56,0
+D0067,2024-04-25,Cian O.,Limerick,SaaS Enterprise,Inbound,44564,0.12,39216,29,1
+D0068,2024-11-30,Sara M.,Cork,Support Package,Direct,1490,0.15,1266,52,0
+D0069,2024-07-07,Tom K.,Waterford,SaaS Basic,Partner,4472,0.19,3622,27,0
+D0070,2024-10-09,Sara M.,Cork,SaaS Enterprise,Outbound,36279,0.07,33739,25,1
+D0071,2024-11-06,Niamh R.,Waterford,Support Package,Outbound,1338,0.02,1311,24,1
+D0072,2024-10-18,Cian O.,Dublin,SaaS Pro,Outbound,15708,0.04,15079,41,1
+D0073,2024-09-20,Tom K.,Waterford,Consulting,Direct,5601,0.18,4592,2,1
+D0074,2024-11-17,Alice B.,Galway,Support Package,Direct,3039,0.25,2279,13,0
+D0075,2024-12-03,Cian O.,Dublin,SaaS Pro,Outbound,8309,0.24,6314,41,1
+D0076,2024-08-09,Declan F.,Cork,SaaS Pro,Inbound,13651,0.24,10374,2,1
+D0077,2024-04-18,Alice B.,Limerick,Consulting,Outbound,9585,0.03,9297,6,0
+D0078,2024-07-12,Cian O.,Waterford,SaaS Basic,Direct,3798,0.17,3152,30,1
+D0079,2024-01-16,Cian O.,Waterford,SaaS Pro,Partner,14405,0.13,12532,9,1
+D0080,2024-10-04,Tom K.,Galway,SaaS Enterprise,Inbound,45523,0.05,43246,2,1
+D0081,2024-08-16,Tom K.,Waterford,Support Package,Inbound,3043,0.19,2464,71,0
+D0082,2024-04-16,Niamh R.,Limerick,Consulting,Partner,9500,0.1,8550,80,1
+D0083,2024-01-13,Alice B.,Waterford,SaaS Enterprise,Direct,50956,0.2,40764,89,0
+D0084,2024-11-28,Tom K.,Dublin,Support Package,Inbound,2586,0.07,2404,24,0
+D0085,2024-12-12,Sara M.,Waterford,Support Package,Inbound,2645,0.2,2116,14,1
+D0086,2024-06-28,Sara M.,Waterford,SaaS Basic,Outbound,5267,0.03,5108,19,0
+D0087,2024-09-09,Alice B.,Limerick,SaaS Enterprise,Outbound,56686,0.2,45348,78,0
+D0088,2024-11-21,Niamh R.,Waterford,SaaS Pro,Partner,18560,0.14,15961,75,0
+D0089,2024-12-30,Sara M.,Cork,Consulting,Outbound,8882,0.15,7549,5,1
+D0090,2024-09-26,Alice B.,Limerick,Support Package,Outbound,2437,0.17,2022,4,1
+D0091,2024-12-24,Cian O.,Dublin,Consulting,Outbound,8034,0.08,7391,1,0
+D0092,2024-11-18,Alice B.,Limerick,SaaS Pro,Partner,8633,0.16,7251,88,0
+D0093,2024-02-07,Niamh R.,Dublin,Consulting,Inbound,6965,0.2,5572,4,0
+D0094,2024-12-16,Niamh R.,Galway,SaaS Enterprise,Partner,33783,0.2,27026,49,1
+D0095,2024-08-27,Niamh R.,Dublin,Consulting,Inbound,8990,0.21,7102,26,1
+D0096,2024-02-05,Sara M.,Dublin,Support Package,Outbound,2390,0.02,2342,63,1
+D0097,2024-03-23,Cian O.,Dublin,SaaS Basic,Outbound,6964,0.04,6685,48,0
+D0098,2024-04-16,Tom K.,Galway,SaaS Enterprise,Inbound,23665,0.15,20115,10,1
+D0099,2024-09-24,Cian O.,Galway,SaaS Basic,Outbound,7344,0.02,7197,1,0
+D0100,2024-06-01,Cian O.,Waterford,Support Package,Inbound,2344,0.14,2015,27,1
+D0101,2024-10-14,Declan F.,Cork,SaaS Enterprise,Outbound,59978,0.15,50981,11,1
+D0102,2024-04-23,Sara M.,Waterford,SaaS Enterprise,Partner,41767,0.22,32578,67,1
+D0103,2024-07-25,Sara M.,Limerick,SaaS Basic,Partner,3068,0.21,2423,46,0
+D0104,2024-03-25,Niamh R.,Limerick,SaaS Enterprise,Partner,48527,0.05,46100,28,0
+D0105,2024-03-24,Tom K.,Cork,Support Package,Outbound,2430,0.24,1846,34,1
+D0106,2024-02-29,Cian O.,Cork,SaaS Enterprise,Inbound,38054,0.08,35009,75,1
+D0107,2024-09-09,Alice B.,Cork,SaaS Basic,Direct,4815,0.03,4670,27,1
+D0108,2024-04-20,Cian O.,Dublin,SaaS Basic,Outbound,4417,0.2,3533,52,1
+D0109,2024-11-09,Declan F.,Galway,Support Package,Inbound,3690,0.2,2952,10,0
+D0110,2024-04-23,Declan F.,Cork,SaaS Basic,Outbound,5749,0.15,4886,26,1
+D0111,2024-04-28,Tom K.,Galway,Consulting,Outbound,9204,0.09,8375,42,1
+D0112,2024-05-12,Sara M.,Limerick,Support Package,Direct,2762,0.14,2375,35,1
+D0113,2024-01-03,Declan F.,Galway,SaaS Pro,Outbound,10797,0.25,8097,33,1
+D0114,2024-03-22,Cian O.,Cork,Support Package,Direct,3015,0.07,2803,17,1
+D0115,2024-10-04,Alice B.,Waterford,SaaS Basic,Outbound,3001,0.1,2700,15,0
+D0116,2024-06-04,Alice B.,Dublin,SaaS Enterprise,Direct,25192,0.03,24436,11,1
+D0117,2024-05-20,Alice B.,Limerick,Support Package,Direct,1800,0.21,1422,109,1
+D0118,2024-05-22,Cian O.,Cork,SaaS Pro,Outbound,17868,0.01,17689,33,0
+D0119,2024-05-13,Cian O.,Cork,Consulting,Partner,7347,0.08,6759,12,1
+D0120,2024-03-30,Sara M.,Limerick,SaaS Basic,Direct,2989,0.15,2540,47,0
+D0121,2024-12-30,Niamh R.,Limerick,SaaS Enterprise,Direct,31085,0.14,26733,8,1
+D0122,2024-02-07,Sara M.,Cork,SaaS Enterprise,Direct,54853,0.19,44430,57,0
+D0123,2024-08-07,Alice B.,Dublin,SaaS Pro,Direct,16222,0.01,16059,25,1
+D0124,2024-06-09,Alice B.,Cork,Support Package,Direct,2580,0.12,2270,39,1
+D0125,2024-12-28,Declan F.,Dublin,Consulting,Inbound,11117,0.17,9227,25,0
+D0126,2024-06-03,Alice B.,Limerick,SaaS Basic,Direct,4623,0.06,4345,18,1
+D0127,2024-07-13,Alice B.,Galway,SaaS Enterprise,Direct,38860,0.08,35751,14,1
+D0128,2024-04-15,Sara M.,Galway,Consulting,Outbound,7602,0.21,6005,2,1
+D0129,2024-08-17,Niamh R.,Waterford,Support Package,Direct,2651,0.12,2332,34,1
+D0130,2024-07-18,Niamh R.,Galway,SaaS Enterprise,Direct,47270,0.19,38288,25,1
+D0131,2024-01-23,Sara M.,Waterford,Consulting,Inbound,7759,0.09,7060,12,1
+D0132,2024-06-15,Cian O.,Waterford,Consulting,Direct,5533,0.07,5145,7,1
+D0133,2024-06-15,Sara M.,Waterford,Support Package,Direct,1453,0.03,1409,74,1
+D0134,2024-07-05,Cian O.,Limerick,Consulting,Direct,9650,0.24,7334,72,1
+D0135,2024-09-25,Declan F.,Waterford,Support Package,Inbound,2188,0.2,1750,6,1
+D0136,2024-07-04,Cian O.,Galway,SaaS Pro,Outbound,11067,0.18,9074,20,0
+D0137,2024-09-29,Niamh R.,Cork,SaaS Enterprise,Direct,35310,0.12,31072,8,0
+D0138,2024-03-09,Alice B.,Cork,SaaS Pro,Outbound,14024,0.06,13182,57,1
+D0139,2024-10-06,Cian O.,Galway,Support Package,Direct,3631,0.01,3594,7,1
+D0140,2024-09-26,Cian O.,Dublin,SaaS Pro,Direct,8082,0.07,7516,3,0
+D0141,2024-08-09,Alice B.,Waterford,SaaS Pro,Inbound,3620,0.16,3040,4,1
+D0142,2024-04-12,Niamh R.,Limerick,Consulting,Partner,11875,0.18,9737,29,1
+D0143,2024-04-06,Declan F.,Dublin,Consulting,Inbound,12102,0.11,10770,4,1
+D0144,2024-07-13,Niamh R.,Limerick,Consulting,Direct,9171,0.05,8712,41,0
+D0145,2024-10-23,Niamh R.,Limerick,Consulting,Direct,8212,0.15,6980,46,1
+D0146,2024-04-07,Sara M.,Dublin,SaaS Enterprise,Direct,27836,0.21,21990,1,1
+D0147,2024-06-10,Niamh R.,Waterford,SaaS Enterprise,Inbound,53944,0.13,46931,55,0
+D0148,2024-09-22,Declan F.,Waterford,Support Package,Inbound,2265,0.1,2038,23,0
+D0149,2024-10-27,Tom K.,Waterford,Consulting,Partner,8569,0.08,7883,3,1
+D0150,2024-12-04,Niamh R.,Dublin,SaaS Enterprise,Inbound,47952,0.16,40279,31,0
+D0151,2024-12-08,Alice B.,Dublin,Consulting,Direct,9672,0.1,8704,48,0
+D0152,2024-07-09,Cian O.,Limerick,SaaS Basic,Inbound,6236,0.1,5612,1,1
+D0153,2024-06-30,Tom K.,Limerick,Consulting,Partner,9517,0.11,8470,9,1
+D0154,2024-07-07,Tom K.,Waterford,SaaS Basic,Inbound,5495,0.25,4121,8,0
+D0155,2024-08-03,Cian O.,Galway,Consulting,Outbound,5118,0.06,4810,47,1
+D0156,2024-09-08,Declan F.,Limerick,SaaS Enterprise,Direct,58862,0.19,47678,17,1
+D0157,2024-04-27,Cian O.,Dublin,SaaS Basic,Direct,3620,0.03,3511,69,0
+D0158,2024-02-20,Declan F.,Cork,SaaS Enterprise,Direct,40078,0.04,38474,23,0
+D0159,2024-01-27,Niamh R.,Cork,SaaS Basic,Outbound,4568,0.11,4065,153,0
+D0160,2024-02-22,Cian O.,Waterford,SaaS Enterprise,Outbound,47375,0.01,46901,23,0
+D0161,2024-04-01,Declan F.,Dublin,SaaS Basic,Partner,3243,0.25,2432,13,0
+D0162,2024-08-17,Sara M.,Waterford,SaaS Basic,Outbound,4591,0.22,3580,1,1
+D0163,2024-02-24,Tom K.,Limerick,Consulting,Partner,8984,0.03,8714,1,0
+D0164,2024-10-01,Sara M.,Limerick,SaaS Pro,Partner,9957,0.13,8662,13,1
+D0165,2024-01-05,Cian O.,Galway,Support Package,Inbound,2760,0.08,2539,35,1
+D0166,2024-02-21,Tom K.,Waterford,SaaS Basic,Inbound,5382,0.14,4628,6,1
+D0167,2024-03-07,Sara M.,Cork,SaaS Enterprise,Outbound,68240,0.18,55956,137,1
+D0168,2024-01-30,Niamh R.,Waterford,Support Package,Partner,1580,0.16,1327,6,0
+D0169,2024-06-05,Sara M.,Limerick,Consulting,Partner,6339,0.07,5895,41,1
+D0170,2024-06-22,Tom K.,Waterford,Consulting,Partner,6238,0.09,5676,18,1
+D0171,2024-01-30,Niamh R.,Galway,Support Package,Partner,2508,0.17,2081,7,1
+D0172,2024-06-17,Alice B.,Cork,SaaS Pro,Partner,9915,0.08,9121,48,1
+D0173,2024-12-25,Alice B.,Waterford,SaaS Enterprise,Partner,57638,0.06,54179,14,0
+D0174,2024-10-17,Cian O.,Galway,SaaS Basic,Outbound,4843,0.06,4552,41,1
+D0175,2024-06-05,Niamh R.,Cork,SaaS Enterprise,Direct,79097,0.0,79097,96,1
+D0176,2024-06-23,Sara M.,Waterford,SaaS Pro,Outbound,14473,0.07,13459,48,0
+D0177,2024-02-28,Sara M.,Cork,SaaS Basic,Direct,5236,0.03,5078,7,1
+D0178,2024-02-22,Sara M.,Galway,SaaS Enterprise,Partner,44424,0.02,43535,9,0
+D0179,2024-02-10,Tom K.,Limerick,SaaS Enterprise,Inbound,43470,0.13,37818,3,1
+D0180,2024-01-05,Niamh R.,Galway,SaaS Pro,Direct,9608,0.02,9415,30,1
+D0181,2024-03-05,Niamh R.,Galway,SaaS Enterprise,Outbound,51987,0.23,40029,43,0
+D0182,2024-09-27,Declan F.,Waterford,SaaS Basic,Outbound,5575,0.17,4627,12,0
+D0183,2024-04-22,Cian O.,Galway,Support Package,Partner,2351,0.23,1810,52,1
+D0184,2024-05-03,Tom K.,Limerick,SaaS Basic,Inbound,5799,0.15,4929,29,1
+D0185,2024-09-28,Sara M.,Limerick,Support Package,Partner,1876,0.0,1876,1,1
+D0186,2024-02-05,Cian O.,Waterford,Consulting,Inbound,7786,0.18,6384,42,0
+D0187,2024-09-16,Cian O.,Waterford,Support Package,Direct,3407,0.14,2930,18,0
+D0188,2024-03-20,Alice B.,Waterford,Support Package,Partner,2113,0.08,1943,17,0
+D0189,2024-06-20,Sara M.,Galway,SaaS Pro,Partner,4480,0.12,3942,48,0
+D0190,2024-08-13,Declan F.,Dublin,SaaS Pro,Partner,5657,0.21,4469,15,1
+D0191,2024-11-23,Niamh R.,Dublin,SaaS Enterprise,Direct,40024,0.07,37222,28,0
+D0192,2024-02-21,Declan F.,Dublin,SaaS Pro,Outbound,12970,0.09,11802,1,1
+D0193,2024-07-08,Declan F.,Limerick,Support Package,Outbound,2431,0.17,2017,90,1
+D0194,2024-11-26,Cian O.,Dublin,SaaS Basic,Direct,4509,0.02,4418,70,0
+D0195,2024-07-01,Niamh R.,Galway,SaaS Basic,Inbound,4310,0.15,3663,6,1
+D0196,2024-11-14,Tom K.,Dublin,Consulting,Inbound,7651,0.2,6120,29,1
+D0197,2024-12-26,Sara M.,Limerick,SaaS Pro,Inbound,15030,0.03,14579,72,1
+D0198,2024-01-29,Niamh R.,Limerick,SaaS Enterprise,Outbound,55350,0.16,46494,15,0
+D0199,2024-06-23,Declan F.,Cork,Consulting,Partner,6597,0.09,6003,3,0
+D0200,2024-09-19,Tom K.,Waterford,SaaS Basic,Outbound,3895,0.09,3544,50,1
+D0201,2024-10-25,Alice B.,Limerick,SaaS Enterprise,Partner,39951,0.19,32360,51,1
+D0202,2024-07-22,Cian O.,Cork,Consulting,Direct,6655,0.16,5590,11,0
+D0203,2024-12-02,Tom K.,Limerick,SaaS Pro,Outbound,6170,0.08,5676,72,0
+D0204,2024-04-09,Declan F.,Limerick,SaaS Enterprise,Outbound,48965,0.12,43089,13,0
+D0205,2024-05-16,Tom K.,Cork,Support Package,Direct,2821,0.03,2736,83,1
+D0206,2024-11-30,Alice B.,Cork,Consulting,Outbound,2434,0.1,2190,1,0
+D0207,2024-05-27,Tom K.,Cork,Consulting,Direct,9169,0.17,7610,1,0
+D0208,2024-11-20,Cian O.,Cork,SaaS Enterprise,Outbound,48648,0.0,48648,22,1
+D0209,2024-08-04,Tom K.,Cork,SaaS Basic,Inbound,5459,0.14,4694,24,1
+D0210,2024-10-12,Tom K.,Cork,SaaS Pro,Outbound,10760,0.02,10544,35,1
+D0211,2024-04-30,Alice B.,Waterford,Support Package,Partner,3836,0.01,3797,10,1
+D0212,2024-10-01,Alice B.,Cork,Support Package,Outbound,2009,0.17,1667,1,0
+D0213,2024-07-17,Alice B.,Waterford,Consulting,Direct,4488,0.03,4353,21,0
+D0214,2024-01-07,Alice B.,Galway,Consulting,Outbound,9429,0.01,9334,74,1
+D0215,2024-03-09,Niamh R.,Galway,SaaS Enterprise,Outbound,27688,0.18,22704,13,1
+D0216,2024-12-23,Declan F.,Limerick,Support Package,Partner,2220,0.2,1776,80,1
+D0217,2024-03-18,Sara M.,Waterford,Consulting,Inbound,7768,0.2,6214,11,1
+D0218,2024-07-03,Sara M.,Cork,SaaS Pro,Inbound,11473,0.2,9178,5,0
+D0219,2024-10-16,Declan F.,Dublin,SaaS Enterprise,Partner,28951,0.06,27213,50,1
+D0220,2024-02-06,Niamh R.,Waterford,SaaS Pro,Partner,17303,0.24,13150,6,1
+D0221,2024-10-22,Tom K.,Waterford,Support Package,Outbound,1861,0.11,1656,25,0
+D0222,2024-02-09,Tom K.,Dublin,Consulting,Direct,9589,0.18,7862,12,1
+D0223,2024-10-29,Niamh R.,Cork,Consulting,Direct,7929,0.1,7136,21,0
+D0224,2024-04-13,Cian O.,Limerick,SaaS Pro,Inbound,18331,0.21,14481,5,1
+D0225,2024-06-27,Declan F.,Waterford,SaaS Pro,Inbound,13101,0.06,12314,111,0
+D0226,2024-12-27,Declan F.,Dublin,SaaS Basic,Inbound,5887,0.13,5121,69,1
+D0227,2024-08-15,Sara M.,Waterford,Support Package,Direct,2235,0.15,1899,2,1
+D0228,2024-03-08,Cian O.,Dublin,SaaS Basic,Direct,4597,0.21,3631,2,1
+D0229,2024-04-16,Niamh R.,Waterford,Consulting,Outbound,3715,0.16,3120,111,1
+D0230,2024-04-18,Declan F.,Waterford,SaaS Basic,Partner,3566,0.23,2745,5,0
+D0231,2024-03-02,Tom K.,Waterford,Support Package,Outbound,2782,0.06,2615,33,1
+D0232,2024-01-20,Cian O.,Cork,Consulting,Partner,10208,0.14,8778,19,1
+D0233,2024-08-03,Declan F.,Galway,Consulting,Outbound,11520,0.24,8755,18,0
+D0234,2024-04-05,Niamh R.,Dublin,SaaS Basic,Outbound,4431,0.17,3677,18,0
+D0235,2024-10-02,Sara M.,Cork,SaaS Basic,Direct,3624,0.12,3189,124,1
+D0236,2024-08-04,Declan F.,Cork,SaaS Basic,Partner,5755,0.17,4776,7,1
+D0237,2024-07-16,Niamh R.,Galway,Support Package,Partner,2693,0.13,2342,42,0
+D0238,2024-02-03,Sara M.,Dublin,SaaS Pro,Outbound,5717,0.09,5202,18,0
+D0239,2024-03-16,Sara M.,Limerick,SaaS Basic,Direct,4078,0.21,3221,21,1
+D0240,2024-10-16,Declan F.,Dublin,Support Package,Outbound,2031,0.13,1766,33,0
+D0241,2024-07-20,Sara M.,Galway,Support Package,Outbound,2200,0.21,1738,1,0
+D0242,2024-09-01,Alice B.,Limerick,SaaS Basic,Inbound,4893,0.14,4207,21,0
+D0243,2024-11-01,Niamh R.,Waterford,Support Package,Inbound,3255,0.19,2636,17,0
+D0244,2024-07-03,Declan F.,Limerick,SaaS Basic,Direct,5755,0.22,4488,73,0
+D0245,2024-09-28,Alice B.,Dublin,Support Package,Inbound,3216,0.15,2733,53,1
+D0246,2024-01-18,Cian O.,Galway,SaaS Enterprise,Direct,44440,0.23,34218,31,0
+D0247,2024-10-03,Declan F.,Galway,Consulting,Direct,9617,0.22,7501,9,1
+D0248,2024-03-15,Niamh R.,Cork,SaaS Pro,Direct,17369,0.23,13374,24,1
+D0249,2024-07-03,Sara M.,Galway,Consulting,Inbound,5679,0.08,5224,58,1
+D0250,2024-05-06,Sara M.,Limerick,SaaS Basic,Inbound,6018,0.18,4934,6,0
+D0251,2024-12-28,Tom K.,Galway,Support Package,Outbound,1967,0.2,1573,44,1
+D0252,2024-11-24,Sara M.,Cork,SaaS Basic,Partner,5625,0.03,5456,16,1
+D0253,2024-09-19,Sara M.,Cork,SaaS Basic,Direct,3901,0.07,3627,7,1
+D0254,2024-09-21,Tom K.,Dublin,Support Package,Outbound,3198,0.08,2942,43,0
+D0255,2024-06-10,Declan F.,Cork,SaaS Enterprise,Direct,57363,0.2,45890,40,1
+D0256,2024-09-26,Declan F.,Cork,Support Package,Partner,1936,0.18,1587,7,0
+D0257,2024-10-27,Niamh R.,Dublin,SaaS Pro,Inbound,10123,0.03,9819,4,1
+D0258,2024-08-21,Sara M.,Waterford,Consulting,Inbound,6812,0.05,6471,14,1
+D0259,2024-01-08,Declan F.,Dublin,SaaS Pro,Partner,15134,0.23,11653,2,0
+D0260,2024-04-27,Alice B.,Waterford,SaaS Enterprise,Partner,51845,0.22,40439,7,1
+D0261,2024-08-14,Sara M.,Cork,SaaS Basic,Outbound,5006,0.24,3804,10,1
+D0262,2024-11-30,Alice B.,Cork,Support Package,Partner,3603,0.09,3278,54,1
+D0263,2024-10-24,Declan F.,Waterford,SaaS Pro,Outbound,14332,0.17,11895,36,1
+D0264,2024-02-23,Cian O.,Waterford,SaaS Enterprise,Outbound,43663,0.01,43226,19,1
+D0265,2024-08-03,Tom K.,Waterford,Support Package,Outbound,2238,0.09,2036,16,1
+D0266,2024-09-13,Declan F.,Waterford,Support Package,Outbound,2200,0.14,1892,15,1
+D0267,2024-12-11,Niamh R.,Galway,Support Package,Outbound,2781,0.12,2447,6,0
+D0268,2024-01-08,Niamh R.,Dublin,Support Package,Outbound,2065,0.13,1796,30,1
+D0269,2024-08-15,Tom K.,Limerick,Consulting,Inbound,6465,0.22,5042,27,1
+D0270,2024-11-24,Alice B.,Galway,SaaS Pro,Direct,14023,0.1,12620,41,1
+D0271,2024-06-05,Declan F.,Dublin,SaaS Enterprise,Inbound,58475,0.19,47364,10,0
+D0272,2024-01-26,Tom K.,Dublin,SaaS Enterprise,Inbound,64176,0.08,59041,39,0
+D0273,2024-02-03,Tom K.,Galway,SaaS Basic,Outbound,4381,0.17,3636,45,0
+D0274,2024-11-25,Cian O.,Cork,Support Package,Inbound,2893,0.09,2632,1,1
+D0275,2024-09-26,Declan F.,Dublin,SaaS Enterprise,Partner,40332,0.07,37508,15,1
+D0276,2024-11-12,Tom K.,Cork,Consulting,Partner,8903,0.23,6855,10,1
+D0277,2024-06-02,Cian O.,Galway,Consulting,Direct,9057,0.09,8241,20,0
+D0278,2024-03-15,Alice B.,Galway,SaaS Enterprise,Outbound,19832,0.11,17650,4,1
+D0279,2024-09-07,Sara M.,Waterford,Support Package,Direct,1425,0.09,1296,13,0
+D0280,2024-12-05,Sara M.,Limerick,Support Package,Direct,2535,0.16,2129,3,0
+D0281,2024-02-28,Niamh R.,Cork,SaaS Enterprise,Inbound,42086,0.19,34089,127,0
+D0282,2024-02-22,Niamh R.,Waterford,Consulting,Partner,8378,0.09,7623,5,1
+D0283,2024-02-04,Tom K.,Dublin,SaaS Pro,Direct,10308,0.07,9586,46,1
+D0284,2024-02-03,Alice B.,Dublin,Consulting,Direct,8179,0.18,6706,6,0
+D0285,2024-11-09,Alice B.,Waterford,Support Package,Partner,3558,0.08,3273,4,0
+D0286,2024-10-08,Niamh R.,Galway,Consulting,Partner,8393,0.05,7973,24,1
+D0287,2024-05-02,Niamh R.,Limerick,SaaS Pro,Direct,14080,0.05,13376,38,0
+D0288,2024-10-15,Tom K.,Waterford,SaaS Enterprise,Direct,36471,0.08,33553,5,1
+D0289,2024-02-20,Alice B.,Galway,SaaS Pro,Partner,12543,0.05,11915,15,1
+D0290,2024-01-23,Cian O.,Galway,SaaS Basic,Inbound,5745,0.21,4538,42,1
+D0291,2024-04-26,Cian O.,Cork,SaaS Basic,Direct,4644,0.15,3947,36,1
+D0292,2024-02-29,Alice B.,Cork,SaaS Basic,Inbound,6480,0.05,6156,45,0
+D0293,2024-01-17,Cian O.,Galway,SaaS Enterprise,Partner,59694,0.13,51933,41,0
+D0294,2024-12-03,Niamh R.,Limerick,SaaS Enterprise,Outbound,38198,0.09,34760,28,1
+D0295,2024-09-07,Sara M.,Cork,SaaS Basic,Direct,6323,0.11,5627,1,1
+D0296,2024-05-21,Niamh R.,Galway,SaaS Pro,Inbound,9581,0.02,9389,44,0
+D0297,2024-06-10,Declan F.,Limerick,SaaS Enterprise,Direct,42168,0.1,37951,3,1
+D0298,2024-10-17,Tom K.,Waterford,SaaS Enterprise,Partner,49305,0.03,47825,7,1
+D0299,2024-03-10,Tom K.,Dublin,SaaS Pro,Inbound,14052,0.11,12506,23,0
+D0300,2024-05-21,Declan F.,Galway,SaaS Pro,Direct,10939,0.09,9954,10,1
+D0301,2024-08-18,Alice B.,Cork,Consulting,Inbound,7151,0.04,6864,28,1
+D0302,2024-01-18,Alice B.,Cork,SaaS Basic,Inbound,3677,0.17,3051,11,1
+D0303,2024-09-14,Cian O.,Galway,SaaS Enterprise,Inbound,19944,0.13,17351,52,0
+D0304,2024-05-18,Niamh R.,Cork,SaaS Basic,Direct,2588,0.05,2458,16,1
+D0305,2024-10-15,Declan F.,Cork,SaaS Pro,Inbound,15929,0.21,12583,7,1
+D0306,2024-10-18,Alice B.,Cork,SaaS Basic,Direct,3200,0.06,3008,18,1
+D0307,2024-05-16,Tom K.,Cork,SaaS Pro,Partner,15033,0.06,14131,62,1
+D0308,2024-10-03,Niamh R.,Waterford,SaaS Basic,Outbound,2838,0.08,2610,17,1
+D0309,2024-09-19,Sara M.,Cork,Consulting,Outbound,7555,0.15,6421,32,1
+D0310,2024-03-13,Tom K.,Cork,SaaS Basic,Direct,6153,0.07,5722,4,1
+D0311,2024-07-03,Alice B.,Waterford,SaaS Pro,Partner,14559,0.12,12811,27,1
+D0312,2024-04-10,Niamh R.,Galway,SaaS Pro,Partner,11580,0.02,11348,43,0
+D0313,2024-12-27,Alice B.,Cork,Support Package,Inbound,1476,0.17,1225,55,0
+D0314,2024-07-06,Declan F.,Waterford,Consulting,Inbound,15917,0.14,13688,2,0
+D0315,2024-12-06,Cian O.,Waterford,SaaS Pro,Inbound,13945,0.12,12271,21,1
+D0316,2024-02-15,Declan F.,Galway,Support Package,Outbound,2567,0.08,2361,6,0
+D0317,2024-11-26,Sara M.,Dublin,SaaS Basic,Partner,3982,0.07,3703,36,0
+D0318,2024-05-09,Sara M.,Limerick,SaaS Enterprise,Outbound,52248,0.06,49113,23,1
+D0319,2024-01-25,Alice B.,Limerick,SaaS Basic,Outbound,4660,0.07,4333,54,0
+D0320,2024-11-30,Cian O.,Waterford,Support Package,Outbound,2820,0.05,2679,1,1
+D0321,2024-03-29,Sara M.,Cork,Support Package,Inbound,2732,0.07,2540,1,1
+D0322,2024-10-17,Cian O.,Cork,SaaS Basic,Outbound,4332,0.1,3898,51,1
+D0323,2024-12-23,Tom K.,Dublin,Consulting,Partner,7633,0.04,7327,8,1
+D0324,2024-09-16,Declan F.,Waterford,SaaS Basic,Outbound,5738,0.19,4647,48,1
+D0325,2024-10-15,Cian O.,Limerick,SaaS Enterprise,Outbound,32473,0.23,25004,78,0
+D0326,2024-08-18,Tom K.,Waterford,SaaS Basic,Inbound,4424,0.1,3981,67,0
+D0327,2024-06-29,Declan F.,Cork,SaaS Basic,Inbound,5806,0.21,4586,16,1
+D0328,2024-04-09,Tom K.,Cork,SaaS Basic,Outbound,4469,0.11,3977,34,0
+D0329,2024-03-29,Niamh R.,Limerick,SaaS Basic,Outbound,4659,0.24,3540,6,1
+D0330,2024-11-08,Alice B.,Limerick,SaaS Basic,Partner,1669,0.14,1435,100,0
+D0331,2024-08-26,Alice B.,Galway,Support Package,Inbound,2127,0.05,2020,4,1
+D0332,2024-04-02,Cian O.,Waterford,SaaS Pro,Inbound,11072,0.25,8304,1,1
+D0333,2024-08-22,Niamh R.,Waterford,SaaS Pro,Inbound,13532,0.14,11637,47,1
+D0334,2024-06-07,Niamh R.,Cork,SaaS Pro,Inbound,17131,0.13,14903,21,1
+D0335,2024-06-23,Alice B.,Limerick,SaaS Pro,Outbound,13985,0.17,11607,45,0
+D0336,2024-08-13,Declan F.,Waterford,Support Package,Outbound,3116,0.18,2555,15,1
+D0337,2024-02-24,Alice B.,Waterford,SaaS Enterprise,Outbound,32929,0.21,26013,11,1
+D0338,2024-08-17,Niamh R.,Waterford,SaaS Pro,Direct,13485,0.11,12001,5,1
+D0339,2024-08-18,Declan F.,Limerick,Support Package,Inbound,1586,0.05,1506,15,0
+D0340,2024-11-02,Sara M.,Cork,SaaS Enterprise,Direct,39191,0.19,31744,110,1
+D0341,2024-10-08,Tom K.,Limerick,Support Package,Inbound,1657,0.02,1623,58,0
+D0342,2024-07-17,Alice B.,Limerick,Consulting,Inbound,10941,0.08,10065,28,0
+D0343,2024-03-25,Declan F.,Waterford,Consulting,Outbound,9570,0.12,8421,17,1
+D0344,2024-03-17,Sara M.,Cork,Support Package,Inbound,2084,0.19,1688,13,1
+D0345,2024-04-20,Declan F.,Cork,SaaS Pro,Direct,15675,0.15,13323,9,1
+D0346,2024-07-10,Niamh R.,Galway,SaaS Basic,Inbound,3314,0.11,2949,49,1
+D0347,2024-08-16,Sara M.,Galway,Consulting,Outbound,8786,0.0,8786,20,1
+D0348,2024-02-21,Declan F.,Cork,SaaS Enterprise,Outbound,24480,0.21,19339,58,1
+D0349,2024-10-01,Sara M.,Galway,SaaS Pro,Outbound,14657,0.11,13044,17,1
+D0350,2024-10-24,Sara M.,Waterford,Support Package,Outbound,2618,0.23,2015,76,1
+D0351,2024-10-01,Tom K.,Cork,SaaS Enterprise,Partner,53362,0.12,46958,34,1
+D0352,2024-05-05,Alice B.,Galway,Support Package,Direct,1556,0.05,1478,7,1
+D0353,2024-07-03,Sara M.,Waterford,SaaS Enterprise,Outbound,44559,0.1,40103,83,1
+D0354,2024-05-27,Tom K.,Galway,SaaS Pro,Outbound,11313,0.2,9050,12,0
+D0355,2024-07-18,Cian O.,Galway,Consulting,Partner,6813,0.17,5654,12,1
+D0356,2024-07-15,Tom K.,Galway,SaaS Pro,Direct,13530,0.02,13259,4,1
+D0357,2024-07-27,Tom K.,Dublin,Consulting,Partner,9969,0.0,9969,34,1
+D0358,2024-10-04,Cian O.,Waterford,SaaS Enterprise,Inbound,57051,0.04,54768,8,1
+D0359,2024-10-02,Tom K.,Cork,SaaS Pro,Direct,8882,0.05,8437,16,1
+D0360,2024-03-09,Sara M.,Waterford,Consulting,Inbound,9466,0.15,8046,13,1
+D0361,2024-03-30,Tom K.,Cork,Support Package,Outbound,2181,0.03,2115,29,1
+D0362,2024-02-15,Tom K.,Waterford,Support Package,Outbound,2395,0.12,2107,36,0
+D0363,2024-12-28,Tom K.,Galway,Support Package,Inbound,3484,0.25,2613,5,1
+D0364,2024-08-24,Tom K.,Cork,SaaS Basic,Partner,5857,0.1,5271,4,1
+D0365,2024-05-16,Niamh R.,Cork,SaaS Basic,Direct,5702,0.18,4675,6,1
+D0366,2024-02-26,Declan F.,Galway,SaaS Basic,Direct,4545,0.2,3636,18,0
+D0367,2024-09-24,Cian O.,Limerick,Consulting,Inbound,7787,0.18,6385,5,0
+D0368,2024-07-15,Declan F.,Limerick,SaaS Pro,Inbound,3627,0.11,3228,12,0
+D0369,2024-03-15,Tom K.,Cork,Support Package,Direct,2932,0.23,2257,48,1
+D0370,2024-11-11,Declan F.,Waterford,SaaS Pro,Direct,10563,0.17,8767,16,1
+D0371,2024-09-26,Alice B.,Dublin,SaaS Basic,Outbound,3319,0.04,3186,21,0
+D0372,2024-12-21,Cian O.,Galway,SaaS Enterprise,Outbound,48562,0.1,43705,10,0
+D0373,2024-08-20,Tom K.,Waterford,SaaS Enterprise,Inbound,49615,0.15,42172,30,1
+D0374,2024-05-05,Cian O.,Dublin,Support Package,Outbound,3037,0.02,2976,3,1
+D0375,2024-03-18,Sara M.,Dublin,SaaS Pro,Outbound,12954,0.2,10363,88,1
+D0376,2024-10-28,Declan F.,Dublin,SaaS Basic,Outbound,4478,0.12,3940,31,0
+D0377,2024-10-02,Cian O.,Limerick,Support Package,Outbound,2748,0.15,2335,25,1
+D0378,2024-09-01,Cian O.,Galway,SaaS Pro,Outbound,9011,0.23,6938,18,1
+D0379,2024-12-23,Sara M.,Dublin,SaaS Basic,Direct,6659,0.02,6525,56,1
+D0380,2024-02-26,Cian O.,Waterford,SaaS Enterprise,Direct,29343,0.03,28462,41,0
+D0381,2024-04-30,Alice B.,Galway,SaaS Basic,Outbound,5345,0.13,4650,2,0
+D0382,2024-06-01,Declan F.,Dublin,Support Package,Direct,2587,0.02,2535,142,1
+D0383,2024-04-22,Sara M.,Galway,SaaS Enterprise,Outbound,34572,0.23,26620,29,1
+D0384,2024-03-29,Cian O.,Limerick,Consulting,Outbound,7635,0.13,6642,1,1
+D0385,2024-09-18,Cian O.,Limerick,SaaS Enterprise,Outbound,41980,0.15,35683,36,1
+D0386,2024-11-18,Tom K.,Galway,Support Package,Direct,2417,0.15,2054,33,1
+D0387,2024-02-29,Sara M.,Galway,SaaS Basic,Inbound,3171,0.25,2378,41,1
+D0388,2024-09-13,Tom K.,Limerick,Support Package,Direct,2212,0.22,1725,12,1
+D0389,2024-06-15,Niamh R.,Galway,Consulting,Partner,7881,0.12,6935,22,1
+D0390,2024-11-14,Alice B.,Limerick,SaaS Basic,Inbound,6130,0.13,5333,1,0
+D0391,2024-09-13,Cian O.,Dublin,SaaS Basic,Outbound,2982,0.16,2504,7,0
+D0392,2024-11-13,Cian O.,Waterford,SaaS Basic,Outbound,5965,0.02,5845,17,1
+D0393,2024-10-28,Cian O.,Dublin,SaaS Basic,Partner,3833,0.15,3258,116,1
+D0394,2024-01-22,Alice B.,Waterford,SaaS Pro,Inbound,5085,0.01,5034,13,1
+D0395,2024-04-21,Alice B.,Waterford,SaaS Pro,Inbound,12864,0.04,12349,65,1
+D0396,2024-05-26,Niamh R.,Cork,Support Package,Direct,3436,0.11,3058,13,1
+D0397,2024-01-12,Declan F.,Waterford,Support Package,Inbound,2695,0.07,2506,1,0
+D0398,2024-02-04,Tom K.,Cork,Consulting,Direct,7613,0.11,6775,90,0
+D0399,2024-06-30,Niamh R.,Cork,Consulting,Partner,3846,0.24,2922,159,1
+D0400,2024-07-06,Alice B.,Limerick,SaaS Pro,Inbound,14842,0.06,13951,1,0
+D0401,2024-12-26,Niamh R.,Limerick,SaaS Pro,Direct,10488,0.05,9963,25,1
+D0402,2024-11-09,Alice B.,Limerick,Consulting,Inbound,8035,0.17,6669,5,0
+D0403,2024-04-16,Tom K.,Limerick,SaaS Enterprise,Direct,46215,0.19,37434,62,0
+D0404,2024-03-08,Tom K.,Limerick,Consulting,Direct,8058,0.11,7171,18,0
+D0405,2024-09-21,Sara M.,Dublin,SaaS Enterprise,Partner,55869,0.18,45812,20,1
+D0406,2024-09-11,Sara M.,Waterford,SaaS Pro,Outbound,14177,0.12,12475,22,1
+D0407,2024-01-13,Cian O.,Limerick,Consulting,Partner,7240,0.14,6226,4,1
+D0408,2024-11-11,Declan F.,Dublin,Consulting,Partner,5970,0.03,5790,38,1
+D0409,2024-05-15,Niamh R.,Dublin,Support Package,Inbound,813,0.07,756,65,1
+D0410,2024-05-12,Cian O.,Dublin,SaaS Pro,Direct,8359,0.14,7188,22,1
+D0411,2024-05-25,Tom K.,Dublin,SaaS Enterprise,Outbound,27484,0.11,24460,2,0
+D0412,2024-03-07,Niamh R.,Limerick,Consulting,Outbound,6775,0.01,6707,16,1
+D0413,2024-02-01,Declan F.,Waterford,SaaS Pro,Direct,13593,0.13,11825,3,1
+D0414,2024-02-12,Sara M.,Waterford,SaaS Pro,Direct,12012,0.17,9969,33,0
+D0415,2024-01-24,Niamh R.,Galway,SaaS Enterprise,Inbound,62286,0.19,50451,4,1
+D0416,2024-07-02,Sara M.,Cork,SaaS Enterprise,Inbound,44995,0.02,44095,2,1
+D0417,2024-05-07,Cian O.,Cork,Support Package,Inbound,3308,0.06,3109,6,1
+D0418,2024-06-03,Niamh R.,Dublin,SaaS Enterprise,Outbound,40061,0.21,31648,43,1
+D0419,2024-03-16,Tom K.,Cork,SaaS Enterprise,Direct,34302,0.22,26755,1,0
+D0420,2024-10-10,Niamh R.,Dublin,SaaS Enterprise,Inbound,37076,0.1,33368,15,1
+D0421,2024-01-20,Declan F.,Cork,Consulting,Outbound,11078,0.23,8530,2,1
+D0422,2024-04-22,Cian O.,Galway,SaaS Basic,Outbound,3207,0.18,2629,4,1
+D0423,2024-04-28,Alice B.,Waterford,SaaS Enterprise,Outbound,32733,0.02,32078,11,1
+D0424,2024-03-26,Declan F.,Limerick,Support Package,Direct,3562,0.11,3170,24,1
+D0425,2024-09-22,Niamh R.,Galway,SaaS Pro,Inbound,13491,0.0,13491,1,1
+D0426,2024-01-25,Alice B.,Dublin,SaaS Enterprise,Outbound,47669,0.23,36705,2,1
+D0427,2024-12-04,Sara M.,Dublin,SaaS Basic,Partner,2087,0.05,1982,83,1
+D0428,2024-03-10,Niamh R.,Waterford,SaaS Basic,Direct,4084,0.05,3879,20,1
+D0429,2024-04-26,Declan F.,Cork,Consulting,Direct,9908,0.24,7530,17,1
+D0430,2024-03-11,Sara M.,Waterford,SaaS Pro,Direct,12287,0.03,11918,62,1
+D0431,2024-01-05,Niamh R.,Galway,Support Package,Inbound,1964,0.13,1708,11,1
+D0432,2024-07-25,Niamh R.,Waterford,SaaS Enterprise,Outbound,34490,0.25,25867,23,1
+D0433,2024-10-15,Declan F.,Cork,SaaS Enterprise,Partner,52625,0.02,51572,4,0
+D0434,2024-06-11,Tom K.,Cork,Support Package,Inbound,1808,0.01,1789,2,1
+D0435,2024-10-30,Declan F.,Waterford,Consulting,Direct,7281,0.01,7208,14,1
+D0436,2024-07-18,Niamh R.,Galway,SaaS Basic,Direct,5068,0.03,4915,25,1
+D0437,2024-06-02,Niamh R.,Dublin,SaaS Pro,Inbound,9581,0.05,9101,62,0
+D0438,2024-03-24,Tom K.,Dublin,SaaS Pro,Partner,12147,0.13,10567,90,0
+D0439,2024-07-25,Sara M.,Dublin,Consulting,Partner,6807,0.04,6534,22,0
+D0440,2024-10-27,Declan F.,Limerick,SaaS Basic,Partner,5469,0.21,4320,12,1
+D0441,2024-02-25,Cian O.,Limerick,SaaS Pro,Partner,13277,0.14,11418,11,0
+D0442,2024-09-09,Niamh R.,Galway,SaaS Basic,Outbound,4555,0.03,4418,33,1
+D0443,2024-05-13,Declan F.,Galway,Support Package,Outbound,3192,0.06,3000,11,0
+D0444,2024-02-24,Tom K.,Waterford,Support Package,Inbound,2060,0.06,1936,66,0
+D0445,2024-09-09,Alice B.,Limerick,SaaS Basic,Direct,5416,0.01,5361,19,0
+D0446,2024-06-20,Cian O.,Dublin,SaaS Pro,Inbound,14341,0.11,12763,7,1
+D0447,2024-06-20,Tom K.,Waterford,Support Package,Partner,2442,0.13,2124,1,1
+D0448,2024-05-04,Declan F.,Limerick,Consulting,Direct,7524,0.17,6244,35,0
+D0449,2024-01-13,Niamh R.,Dublin,Support Package,Inbound,2027,0.06,1905,43,1
+D0450,2024-02-11,Tom K.,Limerick,Support Package,Inbound,3657,0.17,3035,23,1
+D0451,2024-08-19,Cian O.,Limerick,Consulting,Direct,6861,0.16,5763,1,0
+D0452,2024-12-09,Alice B.,Dublin,Support Package,Direct,1836,0.12,1615,27,1
+D0453,2024-10-02,Declan F.,Waterford,SaaS Enterprise,Inbound,71889,0.01,71170,16,1
+D0454,2024-04-25,Sara M.,Dublin,SaaS Basic,Direct,4776,0.11,4250,56,1
+D0455,2024-04-01,Tom K.,Dublin,Consulting,Outbound,7347,0.13,6391,61,1
+D0456,2024-10-02,Niamh R.,Waterford,SaaS Basic,Partner,4465,0.04,4286,32,1
+D0457,2024-05-11,Cian O.,Waterford,SaaS Basic,Outbound,4362,0.21,3445,59,1
+D0458,2024-07-12,Declan F.,Limerick,SaaS Pro,Outbound,9957,0.21,7866,2,1
+D0459,2024-01-13,Alice B.,Limerick,SaaS Enterprise,Outbound,32986,0.11,29357,44,1
+D0460,2024-10-05,Niamh R.,Waterford,SaaS Pro,Partner,11769,0.22,9179,55,1
+D0461,2024-05-26,Sara M.,Limerick,SaaS Enterprise,Outbound,44799,0.25,33599,8,0
+D0462,2024-10-04,Niamh R.,Waterford,Support Package,Partner,2124,0.09,1932,91,1
+D0463,2024-05-14,Cian O.,Limerick,SaaS Enterprise,Partner,46651,0.01,46184,108,0
+D0464,2024-05-09,Declan F.,Dublin,SaaS Enterprise,Partner,51432,0.25,38574,12,0
+D0465,2024-07-15,Alice B.,Cork,Consulting,Direct,7698,0.03,7467,8,1
+D0466,2024-08-27,Alice B.,Dublin,SaaS Basic,Inbound,5529,0.12,4865,84,0
+D0467,2024-11-24,Tom K.,Galway,SaaS Basic,Outbound,4007,0.13,3486,61,0
+D0468,2024-07-14,Cian O.,Limerick,SaaS Basic,Inbound,4708,0.08,4331,36,1
+D0469,2024-10-14,Sara M.,Limerick,SaaS Basic,Outbound,6182,0.06,5811,8,0
+D0470,2024-01-28,Sara M.,Galway,Consulting,Outbound,9350,0.15,7947,27,1
+D0471,2024-06-11,Niamh R.,Cork,SaaS Basic,Partner,5182,0.16,4352,8,0
+D0472,2024-12-26,Tom K.,Galway,SaaS Basic,Partner,7080,0.13,6159,10,1
+D0473,2024-03-11,Cian O.,Limerick,SaaS Pro,Outbound,11356,0.07,10561,1,0
+D0474,2024-09-29,Alice B.,Dublin,Consulting,Inbound,10042,0.09,9138,68,0
+D0475,2024-08-15,Niamh R.,Waterford,SaaS Pro,Inbound,13574,0.04,13031,64,0
+D0476,2024-09-03,Sara M.,Dublin,Consulting,Direct,7045,0.15,5988,20,1
+D0477,2024-08-28,Tom K.,Dublin,SaaS Pro,Direct,14017,0.23,10793,29,1
+D0478,2024-08-23,Declan F.,Waterford,SaaS Basic,Inbound,7232,0.01,7159,57,1
+D0479,2024-12-28,Declan F.,Limerick,SaaS Enterprise,Partner,51915,0.14,44646,25,0
+D0480,2024-12-17,Niamh R.,Dublin,SaaS Basic,Outbound,4107,0.18,3367,3,1
+D0481,2024-01-09,Cian O.,Waterford,SaaS Basic,Outbound,5051,0.07,4697,8,0
+D0482,2024-06-10,Cian O.,Limerick,SaaS Enterprise,Direct,29303,0.15,24907,4,0
+D0483,2024-12-17,Cian O.,Dublin,Support Package,Outbound,2666,0.2,2132,27,1
+D0484,2024-01-09,Alice B.,Waterford,Consulting,Outbound,7479,0.18,6132,99,0
+D0485,2024-03-14,Sara M.,Waterford,SaaS Enterprise,Outbound,56928,0.04,54650,27,0
+D0486,2024-05-30,Niamh R.,Waterford,SaaS Pro,Inbound,6866,0.2,5492,28,1
+D0487,2024-10-30,Declan F.,Cork,SaaS Basic,Inbound,4556,0.19,3690,6,1
+D0488,2024-10-11,Cian O.,Cork,SaaS Pro,Direct,13950,0.11,12415,41,1
+D0489,2024-05-13,Declan F.,Limerick,Support Package,Direct,2602,0.15,2211,57,1
+D0490,2024-05-17,Declan F.,Galway,SaaS Enterprise,Direct,53754,0.04,51603,27,0
+D0491,2024-12-09,Alice B.,Limerick,SaaS Enterprise,Partner,46068,0.24,35011,11,0
+D0492,2024-04-25,Alice B.,Dublin,Consulting,Direct,8161,0.06,7671,3,1
+D0493,2024-05-09,Declan F.,Cork,SaaS Basic,Inbound,3982,0.14,3424,4,1
+D0494,2024-07-18,Niamh R.,Waterford,SaaS Basic,Partner,6418,0.01,6353,26,0
+D0495,2024-03-28,Sara M.,Waterford,SaaS Pro,Outbound,13195,0.13,11479,21,1
+D0496,2024-03-28,Sara M.,Waterford,Support Package,Direct,2379,0.2,1903,18,1
+D0497,2024-06-01,Alice B.,Limerick,SaaS Basic,Direct,2753,0.24,2092,10,0
+D0498,2024-05-23,Niamh R.,Galway,SaaS Basic,Inbound,5150,0.22,4017,13,1
+D0499,2024-11-26,Tom K.,Galway,Consulting,Partner,8988,0.1,8089,35,0
+D0500,2024-01-13,Sara M.,Limerick,Support Package,Direct,1566,0.13,1362,2,0
